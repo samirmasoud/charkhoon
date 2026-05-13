@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>چرخنده</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>چرخنده</h1>
+
+    <div class="card" id="step1Card">
+      <h2>مرحله ۱: تنظیمات اولیه</h2>
+
+      <label for="sectionCount">تعداد بخش‌ها</label>
+      <input id="sectionCount" type="number" min="2" max="36" value="4" />
+
+      <label for="spinCount">تعداد دفعات چرخش</label>
+      <input id="spinCount" type="number" min="1" max="200" value="20" />
+
+      <button id="makeSectionsBtn">بعدی</button>
+    </div>
+
+    <div class="card" id="colorsCard" style="display:none;">
+      <h2>مرحله ۲: انتخاب رنگ هر بخش</h2>
+      <div id="colorsContainer"></div>
+      <button id="drawBtn">رسم چرخنده</button>
+    </div>
+
+    <div class="wheel-box" id="wheelBox" style="display:none;">
+      <canvas id="wheelCanvas" width="500" height="500"></canvas>
+
+      <div id="arrow" class="clock-arrow">
+        <div class="arrow-shaft"></div>
+        <div class="arrow-head"></div>
+        <div class="arrow-center"></div>
+      </div>
+    </div>
+
+    <div class="card" id="controlsCard" style="display:none;">
+      <button id="spinOnceBtn">یک چرخش</button>
+      <button id="spinMultiBtn">چرخش چندگانه</button>
+      <button id="restartBtn" style="display:none;">شروع مجدد</button>
+    </div>
+
+    <div class="card" id="resultCard" style="display:none;">
+      <h2>نتیجه</h2>
+      <p id="lastResult">هنوز چرخشی انجام نشده</p>
+    </div>
+
+    <div class="card" id="statsCard" style="display:none;">
+      <h2>آمار</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>رنگ</th>
+            <th>نمونه</th>
+            <th>تعداد</th>
+            <th>درصد</th>
+          </tr>
+        </thead>
+        <tbody id="statsBody"></tbody>
+      </table>
+      <p id="totalSpins">مجموع: 0</p>
+    </div>
+  </div>
+
+  <div class="creator">سازنده: سید امیر مسعود سرآبادان</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
